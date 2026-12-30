@@ -24,7 +24,7 @@ body {
 body {
   background:
     radial-gradient(1100px 620px at 85% -12%, rgba(52, 211, 153, 0.1), transparent 60%),
-    radial-gradient(900px 540px at -10% 0%, rgba(139, 92, 246, 0.12), transparent 50%),
+    radial-gradient(900px 540px at -10% 0%, rgba(139, 92, 246, 0.12), transparent 55%),
     #070b14;
   color: #e8edf6;
   font-family: var(--font-sans);
@@ -146,7 +146,7 @@ select.field option {
 }
 .account-amber {
   background:
-    radial-gradient(420px 220px at 90% -20%, rgb(251, 191, 36, 0.3), transparent 65%),
+    radial-gradient(420px 220px at 90% -20%, rgba(251, 191, 36, 0.3), transparent 65%),
     linear-gradient(140deg, #3b2a12 0%, #2a2114 55%, #141a26 100%);
 }
 
