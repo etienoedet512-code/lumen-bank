@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+build
+.DS_Store
+*.pem
+*.tsbuildinfo
+next-env.d.ts
+data/db.json
+data/db.json.tmp
+preview-*.png
+/freebuff-sites-build/
+/.open-next/
+/.wrangler/
