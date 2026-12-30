@@ -86,7 +86,7 @@ const paths: Record<IconName, React.ReactNode> = {
   ),
   plus: <path d="M12 5v14M5 12h14" />,
   "arrow-up": <path d="M12 19V5m0 0-6 6m6-6 6 6" />,
-  "arrow-down": <path d="M12 5v14m0 0 6-6m6 6-6 6" />,
+  "arrow-down": <path d="M12 5v14m0 0 6-6m-6 6-6-6" />,
   "chevron-right": <path d="m9 5 7 7-7 7" />,
   lock: (
     <>

@@ -279,7 +279,7 @@ export default function TransferForm({
         </button>
         <p className="flex items-center justify-center gap-1.5 text-[10.5px] text-slate-600">
           <Icon name="lock" className="h-3 w-3" />
-          Protected transfer · 256-bit encryption
+Protected transfer · 256-bit encryption
         </p>
       </div>
     </form>
